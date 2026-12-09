@@ -1,0 +1,152 @@
+material_id,material_description,material_group,plant_id,criticality,jit_jis,safety_stock_days,standard_price_eur,unit,main_supplier_id
+M100001,Front left side member,Metal/Stamped parts,HN01,A,True,3,63.92,PC,S1001
+M100002,Floor cross member,Metal/Stamped parts,KA01,A,False,7,23.8,PC,S1001
+M100003,Floor cross member,Metal/Stamped parts,HU01,A,True,7,13.87,PC,S1017
+M100004,Door reinforcement,Metal/Stamped parts,LE01,C,False,14,83.84,PC,S1001
+M100005,Door reinforcement,Metal/Stamped parts,HU01,A,True,5,24.76,PC,S1001
+M100006,Battery mounting bracket,Metal/Stamped parts,LE01,A,True,5,19.61,PC,S1001
+M100007,Battery mounting bracket,Metal/Stamped parts,HU01,A,False,7,25.3,PC,S1001
+M100008,Strut mount,Metal/Stamped parts,LE01,B,False,7,59.97,PC,S1001
+M100009,Strut mount,Metal/Stamped parts,HU01,A,True,7,41.73,PC,S1017
+M100010,BMS control unit,Electronics,KA01,A,True,1,279.93,PC,S1002
+M100011,BMS control unit,Electronics,LE01,C,False,10,277.28,PC,S1002
+M100012,Gateway module,Electronics,KA01,A,True,3,65.22,PC,S1002
+M100013,Gateway module,Electronics,HN01,A,True,7,605.11,PC,S1002
+M100014,Gateway module,Electronics,LE01,A,False,2,360.27,PC,S1002
+M100015,Front radar sensor,Electronics,KA01,A,True,1,543.89,PC,S1018
+M100016,Front radar sensor,Electronics,LE01,A,True,1,92.86,PC,S1018
+M100017,Inverter control board,Electronics,KA01,A,False,5,168.37,PC,S1002
+M100018,Inverter control board,Electronics,HN01,C,False,7,82.59,PC,S1018
+M100019,Inverter control board,Electronics,HU01,C,False,14,827.93,PC,S1002
+M100020,ADAS camera module,Electronics,KA01,B,False,7,77.9,PC,S1018
+M100021,ADAS camera module,Electronics,HN01,A,True,3,137.4,PC,S1018
+M100022,Charging control unit,Electronics,KA01,A,False,7,328.04,PC,S1018
+M100023,Charging control unit,Electronics,HN01,A,True,1,185.0,PC,S1018
+M100024,Charging control unit,Electronics,LE01,A,True,2,79.39,PC,S1010
+M100025,Front bumper,Plastic parts,HN01,B,False,5,32.7,PC,S1003
+M100026,Front bumper,Plastic parts,LE01,B,False,14,60.16,PC,S1003
+M100027,Front bumper,Plastic parts,HU01,C,False,5,23.78,PC,S1003
+M100028,Wheel arch liner,Plastic parts,KA01,B,False,10,11.68,PC,S1003
+M100029,Wheel arch liner,Plastic parts,HN01,B,False,7,20.17,PC,S1003
+M100030,Wheel arch liner,Plastic parts,HU01,B,False,14,29.08,PC,S1003
+M100031,Door inner trim,Plastic parts,HN01,C,False,14,40.65,PC,S1003
+M100032,Door inner trim,Plastic parts,LE01,B,False,14,91.89,PC,S1003
+M100033,Door inner trim,Plastic parts,HU01,B,False,7,29.16,PC,S1003
+M100034,Cable duct,Plastic parts,HN01,B,False,14,103.32,PC,S1003
+M100035,Cable duct,Plastic parts,LE01,C,False,5,11.28,PC,S1003
+M100036,Cable duct,Plastic parts,HU01,C,False,5,19.93,PC,S1003
+M100037,Battery cover,Plastic parts,KA01,C,False,7,13.65,PC,S1003
+M100038,Battery cover,Plastic parts,HN01,C,False,10,6.75,PC,S1003
+M100039,Battery cover,Plastic parts,LE01,B,False,5,98.17,PC,S1003
+M100040,Drive shaft,Machined parts,KA01,B,False,5,45.33,PC,S1004
+M100041,Drive shaft,Machined parts,LE01,C,False,7,61.3,PC,S1004
+M100042,Drive shaft,Machined parts,HU01,B,False,14,41.78,PC,S1004
+M100043,Transmission shaft,Machined parts,KA01,C,False,14,40.64,PC,S1004
+M100044,Transmission shaft,Machined parts,HN01,B,False,5,148.38,PC,S1004
+M100045,Transmission shaft,Machined parts,LE01,C,False,5,191.09,PC,S1004
+M100046,Transmission shaft,Machined parts,HU01,C,False,10,39.89,PC,S1004
+M100047,Bearing flange,Machined parts,KA01,B,False,10,59.99,PC,S1004
+M100048,Bearing flange,Machined parts,LE01,B,False,10,252.31,PC,S1004
+M100049,E-motor rotor shaft,Machined parts,HN01,B,False,5,41.44,PC,S1004
+M100050,High-voltage cable set,Wiring harnesses,HN01,A,True,7,378.05,PC,S1005
+M100051,Cockpit wiring harness,Wiring harnesses,KA01,A,False,5,182.74,PC,S1005
+M100052,Cockpit wiring harness,Wiring harnesses,HN01,A,False,5,116.73,PC,S1005
+M100053,Cockpit wiring harness,Wiring harnesses,HU01,A,False,7,81.31,PC,S1005
+M100054,Door wiring harness,Wiring harnesses,KA01,A,True,7,48.39,PC,S1005
+M100055,Door wiring harness,Wiring harnesses,LE01,B,False,5,60.38,PC,S1005
+M100056,Door wiring harness,Wiring harnesses,HU01,A,True,2,55.67,PC,S1005
+M100057,Battery ground cable,Wiring harnesses,KA01,A,False,7,46.6,PC,S1005
+M100058,Battery ground cable,Wiring harnesses,HN01,C,False,7,169.51,PC,S1005
+M100059,Battery ground cable,Wiring harnesses,LE01,A,True,5,67.25,PC,S1005
+M100060,Battery ground cable,Wiring harnesses,HU01,A,True,3,46.06,PC,S1005
+M100061,E-drive motor housing,Castings/Aluminium,KA01,A,False,5,601.43,PC,S1006
+M100062,Cast strut tower,Castings/Aluminium,KA01,A,False,1,292.81,PC,S1006
+M100063,Cast strut tower,Castings/Aluminium,HN01,A,True,1,203.18,PC,S1006
+M100064,Cast strut tower,Castings/Aluminium,LE01,A,True,1,219.43,PC,S1006
+M100065,Cast strut tower,Castings/Aluminium,HU01,A,False,2,176.74,PC,S1006
+M100066,Transmission housing,Castings/Aluminium,LE01,A,False,2,177.11,PC,S1006
+M100067,Driver seat (complete),Interior/Seats,HN01,B,False,5,399.57,PC,S1007
+M100068,Driver seat (complete),Interior/Seats,LE01,C,False,10,480.96,PC,S1007
+M100069,Driver seat (complete),Interior/Seats,HU01,B,False,10,377.99,PC,S1007
+M100070,Rear bench seat,Interior/Seats,KA01,B,False,10,990.46,PC,S1007
+M100071,Center console,Interior/Seats,HU01,B,False,10,351.45,PC,S1007
+M100072,Headliner,Interior/Seats,KA01,B,False,10,325.96,PC,S1007
+M100073,Headliner,Interior/Seats,HN01,C,False,14,287.15,PC,S1007
+M100074,Headliner,Interior/Seats,LE01,C,False,14,361.61,PC,S1007
+M100075,Headliner,Interior/Seats,HU01,B,False,7,85.21,PC,S1007
+M100076,Front brake caliper,Brake systems,KA01,C,False,10,237.89,PC,S1008
+M100077,Front brake caliper,Brake systems,HN01,C,False,10,316.54,PC,S1008
+M100078,Front brake caliper,Brake systems,LE01,B,False,7,82.51,PC,S1008
+M100079,Front brake caliper,Brake systems,HU01,B,False,10,345.29,PC,S1008
+M100080,Electric brake booster,Brake systems,KA01,C,False,7,95.15,PC,S1008
+M100081,Electric brake booster,Brake systems,HU01,C,False,5,283.53,PC,S1008
+M100082,Pouch cell 72Ah,Battery cells/materials,LE01,B,False,5,223.76,PC,S1009
+M100083,Pouch cell 72Ah,Battery cells/materials,HU01,A,False,5,212.19,PC,S1009
+M100084,Cathode material NMC811,Battery cells/materials,KA01,B,False,14,2467.43,KG,S1009
+M100085,Cathode material NMC811,Battery cells/materials,LE01,A,False,5,2490.12,KG,S1009
+M100086,Cell module 12s,Battery cells/materials,KA01,A,False,1,87.04,PC,S1009
+M100087,Cell module 12s,Battery cells/materials,HN01,A,True,1,1683.81,PC,S1009
+M100088,Cell module 12s,Battery cells/materials,LE01,B,False,5,437.52,PC,S1009
+M100089,Battery module thermal paste,Battery cells/materials,KA01,C,False,14,1036.64,PC,S1009
+M100090,Battery module thermal paste,Battery cells/materials,LE01,A,True,5,73.23,PC,S1009
+M100091,Returnable small load carrier (KLT),Packaging,LE01,C,False,5,24.33,PC,S1011
+M100092,Special load carrier (door),Packaging,HN01,B,False,10,16.27,PC,S1011
+M100093,Special load carrier (door),Packaging,HU01,B,False,10,2.73,PC,S1011
+M100094,Film packaging,Packaging,HU01,C,False,7,49.94,PC,S1011
+M100095,Torx screw M8,Fasteners,KA01,C,False,5,0.55,PC,S1012
+M100096,Torx screw M8,Fasteners,HN01,B,False,5,0.22,PC,S1012
+M100097,Torx screw M8,Fasteners,LE01,B,False,5,0.08,PC,S1012
+M100098,Torx screw M8,Fasteners,HU01,C,False,7,0.48,PC,S1012
+M100099,Aluminium blind rivet,Fasteners,KA01,B,False,14,0.23,PC,S1012
+M100100,Aluminium blind rivet,Fasteners,HN01,B,False,10,0.06,PC,S1012
+M100101,Aluminium blind rivet,Fasteners,LE01,B,False,7,0.11,PC,S1012
+M100102,Aluminium blind rivet,Fasteners,HU01,C,False,10,0.55,PC,S1012
+M100103,Trim clips,Fasteners,KA01,B,False,5,0.91,PC,S1012
+M100104,Trim clips,Fasteners,HN01,B,False,7,0.19,PC,S1012
+M100105,Trim clips,Fasteners,LE01,C,False,14,1.32,PC,S1012
+M100106,Trim clips,Fasteners,HU01,B,False,10,0.96,PC,S1012
+M100107,Self-locking nut M10,Fasteners,KA01,B,False,5,0.31,PC,S1012
+M100108,Self-locking nut M10,Fasteners,HN01,B,False,5,0.06,PC,S1012
+M100109,Self-locking nut M10,Fasteners,LE01,B,False,5,0.09,PC,S1012
+M100110,Self-locking nut M10,Fasteners,HU01,C,False,10,1.06,PC,S1012
+M100111,Base coat mineral grey,Paints/Chemicals,KA01,C,False,10,10.9,KG,S1013
+M100112,Base coat mineral grey,Paints/Chemicals,HN01,C,False,5,55.18,KG,S1013
+M100113,Base coat mineral grey,Paints/Chemicals,HU01,C,False,14,31.98,KG,S1013
+M100114,2K clear coat,Paints/Chemicals,HN01,B,False,7,12.19,KG,S1013
+M100115,2K clear coat,Paints/Chemicals,LE01,C,False,14,11.18,KG,S1013
+M100116,Structural adhesive,Paints/Chemicals,LE01,B,False,14,19.74,KG,S1013
+M100117,Structural adhesive,Paints/Chemicals,HU01,B,False,7,36.65,KG,S1013
+M100118,Cavity wax,Paints/Chemicals,KA01,C,False,7,11.52,KG,S1013
+M100119,Cavity wax,Paints/Chemicals,HN01,B,False,5,12.79,KG,S1013
+M100120,Cavity wax,Paints/Chemicals,HU01,B,False,7,9.48,KG,S1013
+M100121,Panoramic roof,Glass,HN01,A,True,7,125.25,PC,S1014
+M100122,Panoramic roof,Glass,LE01,B,False,14,437.91,PC,S1014
+M100123,Rear side window,Glass,LE01,A,True,1,189.04,PC,S1014
+M100124,Welding robot spare part,MRO/Maintenance,KA01,C,False,7,40.43,PC,S1015
+M100125,Welding robot spare part,MRO/Maintenance,HN01,C,False,5,2667.36,PC,S1015
+M100126,Welding robot spare part,MRO/Maintenance,LE01,C,False,10,70.89,PC,S1015
+M100127,Welding robot spare part,MRO/Maintenance,HU01,C,False,10,479.8,PC,S1015
+M100128,Conveyor belt maintenance,MRO/Maintenance,KA01,B,False,14,3256.95,PC,S1015
+M100129,Conveyor belt maintenance,MRO/Maintenance,HN01,C,False,14,897.23,PC,S1015
+M100130,Conveyor belt maintenance,MRO/Maintenance,LE01,C,False,10,3669.84,PC,S1015
+M100131,Conveyor belt maintenance,MRO/Maintenance,HU01,C,False,10,103.91,PC,S1015
+M100132,Safety gloves,MRO/Maintenance,KA01,B,False,14,3689.61,PC,S1015
+M100133,Safety gloves,MRO/Maintenance,HN01,C,False,10,1263.4,PC,S1015
+M100134,Safety gloves,MRO/Maintenance,LE01,C,False,14,1484.75,PC,S1015
+M100135,Safety gloves,MRO/Maintenance,HU01,C,False,10,27.62,PC,S1015
+M100136,Compressed air hose,MRO/Maintenance,KA01,C,False,14,933.1,PC,S1015
+M100137,Compressed air hose,MRO/Maintenance,HN01,C,False,14,483.94,PC,S1015
+M100138,Compressed air hose,MRO/Maintenance,LE01,B,False,10,17.7,PC,S1015
+M100139,Compressed air hose,MRO/Maintenance,HU01,C,False,14,56.58,PC,S1015
+M100140,Light barrier sensor,MRO/Maintenance,KA01,C,False,14,405.69,PC,S1015
+M100141,Light barrier sensor,MRO/Maintenance,HN01,C,False,7,42.77,PC,S1015
+M100142,Light barrier sensor,MRO/Maintenance,LE01,C,False,10,3972.02,PC,S1015
+M100143,Light barrier sensor,MRO/Maintenance,HU01,C,False,10,372.15,PC,S1015
+M100144,Heat pump,Thermal management,KA01,B,False,10,1309.32,PC,S1016
+M100145,Heat pump,Thermal management,HN01,B,False,7,356.21,PC,S1016
+M100146,Heat pump,Thermal management,LE01,C,False,5,438.61,PC,S1016
+M100147,Heat pump,Thermal management,HU01,C,False,14,405.75,PC,S1016
+M100148,Battery cooling plate,Thermal management,KA01,C,False,14,294.18,PC,S1016
+M100149,Battery cooling plate,Thermal management,HN01,C,False,7,324.01,PC,S1016
+M100150,Electric refrigerant compressor,Thermal management,HN01,B,False,10,265.6,PC,S1016
+M100151,Electric refrigerant compressor,Thermal management,LE01,B,False,5,1188.26,PC,S1016

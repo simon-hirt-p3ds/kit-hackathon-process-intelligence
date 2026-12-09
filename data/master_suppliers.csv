@@ -1,0 +1,19 @@
+supplier_id,supplier_name,country,city,category,edi_connected
+S1001,Kowalski Metal Parts Sp. z o.o.,PL,Poznań,Metal/Stamped parts,False
+S1002,Shenzhen Precision Electronics Ltd.,CN,Shenzhen,Electronics,False
+S1003,Iberia Plastics S.L.,ES,Valencia,Plastic parts,False
+S1004,Schwarzwald Präzisionstechnik GmbH,DE,Freiburg,Machined parts,True
+S1005,Neckar Kabelsysteme GmbH,DE,Esslingen,Wiring harnesses,True
+S1006,Donau Gusswerke AG,AT,Linz,Castings/Aluminium,True
+S1007,Bohemia Seating s.r.o.,CZ,Plzeň,Interior/Seats,True
+S1008,Lombardia Freni S.p.A.,IT,Brescia,Brake systems,True
+S1009,Nordic Battery Materials AB,SE,Skellefteå,Battery cells/materials,False
+S1010,Rhein-Main Elektronik GmbH,DE,Offenbach,Electronics,True
+S1011,Alföld Logistics & Packaging Kft.,HU,Kecskemét,Packaging,True
+S1012,Pannonia Fasteners Kft.,HU,Debrecen,Fasteners,True
+S1013,Saxonia Lackchemie GmbH,DE,Chemnitz,Paints/Chemicals,True
+S1014,Anatolia Auto Glass A.Ş.,TR,Bursa,Glass,False
+S1015,Baden Industrieservice GmbH,DE,Karlsruhe,MRO/Maintenance,False
+S1016,Flandern Thermal Systems NV,BE,Gent,Thermal management,True
+S1017,Tatra Steel Components a.s.,SK,Košice,Metal/Stamped parts,True
+S1018,Hanse Sensorik GmbH,DE,Bremen,Electronics,True

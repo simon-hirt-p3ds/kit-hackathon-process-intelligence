@@ -1,0 +1,77 @@
+user_id,role,department,scope
+BUY_01_01,Buyer,Purchasing,PG01
+BUY_01_02,Buyer,Purchasing,PG01
+BUY_01_03,Buyer,Purchasing,PG01
+BUY_01_04,Buyer,Purchasing,PG01
+BUY_01_05,Buyer,Purchasing,PG01
+BUY_01_06,Buyer,Purchasing,PG01
+BUY_02_01,Buyer,Purchasing,PG02
+BUY_02_02,Buyer,Purchasing,PG02
+BUY_02_03,Buyer,Purchasing,PG02
+BUY_02_04,Buyer,Purchasing,PG02
+BUY_03_01,Buyer,Purchasing,PG03
+BUY_03_02,Buyer,Purchasing,PG03
+BUY_03_03,Buyer,Purchasing,PG03
+BUY_03_04,Buyer,Purchasing,PG03
+BUY_03_05,Buyer,Purchasing,PG03
+BUY_04_01,Buyer,Purchasing,PG04
+BUY_04_02,Buyer,Purchasing,PG04
+BUY_04_03,Buyer,Purchasing,PG04
+REQ_KA01_01,Requester,Production/Maintenance,KA01
+REQ_KA01_02,Requester,Production/Maintenance,KA01
+REQ_KA01_03,Requester,Production/Maintenance,KA01
+REQ_KA01_04,Requester,Production/Maintenance,KA01
+DISPO_KA01_01,MRP Controller,Materials Management,KA01
+DISPO_KA01_02,MRP Controller,Materials Management,KA01
+WH_KA01_01,Warehouse Clerk (Goods Receipt),Logistics,KA01
+WH_KA01_02,Warehouse Clerk (Goods Receipt),Logistics,KA01
+QM_KA01_01,Quality Inspector,Quality Management,KA01
+QM_KA01_02,Quality Inspector,Quality Management,KA01
+CC_KA01_01,Cost Center Manager,Controlling,KA01
+REQ_HN01_01,Requester,Production/Maintenance,HN01
+REQ_HN01_02,Requester,Production/Maintenance,HN01
+REQ_HN01_03,Requester,Production/Maintenance,HN01
+REQ_HN01_04,Requester,Production/Maintenance,HN01
+DISPO_HN01_01,MRP Controller,Materials Management,HN01
+DISPO_HN01_02,MRP Controller,Materials Management,HN01
+WH_HN01_01,Warehouse Clerk (Goods Receipt),Logistics,HN01
+WH_HN01_02,Warehouse Clerk (Goods Receipt),Logistics,HN01
+QM_HN01_01,Quality Inspector,Quality Management,HN01
+QM_HN01_02,Quality Inspector,Quality Management,HN01
+CC_HN01_01,Cost Center Manager,Controlling,HN01
+REQ_LE01_01,Requester,Production/Maintenance,LE01
+REQ_LE01_02,Requester,Production/Maintenance,LE01
+REQ_LE01_03,Requester,Production/Maintenance,LE01
+REQ_LE01_04,Requester,Production/Maintenance,LE01
+DISPO_LE01_01,MRP Controller,Materials Management,LE01
+DISPO_LE01_02,MRP Controller,Materials Management,LE01
+WH_LE01_01,Warehouse Clerk (Goods Receipt),Logistics,LE01
+WH_LE01_02,Warehouse Clerk (Goods Receipt),Logistics,LE01
+QM_LE01_01,Quality Inspector,Quality Management,LE01
+QM_LE01_02,Quality Inspector,Quality Management,LE01
+CC_LE01_01,Cost Center Manager,Controlling,LE01
+REQ_HU01_01,Requester,Production/Maintenance,HU01
+REQ_HU01_02,Requester,Production/Maintenance,HU01
+REQ_HU01_03,Requester,Production/Maintenance,HU01
+REQ_HU01_04,Requester,Production/Maintenance,HU01
+DISPO_HU01_01,MRP Controller,Materials Management,HU01
+DISPO_HU01_02,MRP Controller,Materials Management,HU01
+WH_HU01_01,Warehouse Clerk (Goods Receipt),Logistics,HU01
+WH_HU01_02,Warehouse Clerk (Goods Receipt),Logistics,HU01
+QM_HU01_01,Quality Inspector,Quality Management,HU01
+QM_HU01_02,Quality Inspector,Quality Management,HU01
+CC_HU01_01,Cost Center Manager,Controlling,HU01
+AP_01,Accounts Payable Clerk,Finance,ALL
+AP_02,Accounts Payable Clerk,Finance,ALL
+AP_03,Accounts Payable Clerk,Finance,ALL
+APPR_L1_01,Purchasing Team Lead (Approval Level 1),Purchasing,ALL
+APPR_L1_02,Purchasing Team Lead (Approval Level 1),Purchasing,ALL
+APPR_L2_01,Head of Purchasing (Approval Level 2),Purchasing,ALL
+SCM_01,Supply Chain Manager,Supply Chain Management,ALL
+SCM_02,Supply Chain Manager,Supply Chain Management,ALL
+BATCH_MRP,System Job MRP Run,System,ALL
+BATCH_EDI,System Job EDI Interface,System,ALL
+BATCH_WF,System Job Workflow/Auto-Approval,System,ALL
+BATCH_PAY,System Job Payment Run,System,ALL
+SUPPLIER_PORTAL,Supplier (Portal/EDI),External,ALL
+LINE_MES,Production Control (MES),Production,ALL
