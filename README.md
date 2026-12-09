@@ -11,7 +11,7 @@ Data package and starter notebook for the hackathon *No AI without Process Intel
 1. Click **Open in Colab** above. You need a Google account.
 2. *File → Save a copy in Drive*, so that you can save your changes.
 3. Run the cells one by one with **Shift+Enter**. The first cell installs the libraries and downloads the data automatically.
-4. For the AI agent (Part 2), store the API key you get at the kick-off as a **Colab secret** named `AZURE_OPENAI_API_KEY` (key icon in the left sidebar). The notebook explains how.
+4. For the AI agent (Part 2), run cell 2.1 and type the **event code** from the kick-off slide into the field that appears. Fallback: paste the API key there, or store it as a **Colab secret** named `AZURE_OPENAI_API_KEY` (key icon in the left sidebar). The notebook explains how.
 
 ## The story
 
